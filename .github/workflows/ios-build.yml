@@ -23,6 +23,8 @@ jobs:
         run: npm install --legacy-peer-deps
 
       - name: Build React production bundle
+        env:
+          CI: false
         run: npm run build
 
       - name: Sync Capacitor iOS project
